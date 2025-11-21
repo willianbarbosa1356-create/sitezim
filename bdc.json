@@ -1,0 +1,65 @@
+{
+  "Carreiras": [
+    {
+      "nome": "Desenvolvedor de Software",
+      "descricao": "Cria e mantém software para computadores e outras dispositivos.",
+      "ano": 1960,
+      "link": "https://www.glassdoor.com.br/Sal%C3%A1rios/desenvolvedor-de-software-sal%C3%A1rio-SRCH_KO0,25.htm"
+    },
+    {
+      "nome": "Engenheiro de Dados",
+      "descricao": "Projeta e constrói sistemas para coletar, armazenar e analisar dados em grande escala.",
+      "ano": 2010,
+      "link": "https://www.glassdoor.com.br/Sal%C3%A1rios/engenheiro-de-dados-sal%C3%A1rio-SRCH_KO0,20.htm"
+    },
+    {
+      "nome": "Cientista de Dados",
+      "descricao": "Analisa dados para extrair conhecimento e insights para a tomada de decisão.",
+      "ano": 2008,
+      "link": "https://www.glassdoor.com.br/Sal%C3%A1rios/cientista-de-dados-sal%C3%A1rio-SRCH_KO0,19.htm"
+    },
+    {
+      "nome": "Administrador de Sistemas",
+      "descricao": "Responsável pela manutenção, configuração e operação confiável de sistemas de computador.",
+      "ano": 1990,
+      "link": "https://www.glassdoor.com.br/Sal%C3%A1rios/administrador-de-sistemas-sal%C3%A1rio-SRCH_KO0,27.htm"
+    },
+    {
+      "nome": "Engenheiro de DevOps",
+      "descricao": "Trabalha com desenvolvedores e administradores de sistemas para automatizar a entrega de software.",
+      "ano": 2009,
+      "link": "https://www.glassdoor.com.br/Sal%C3%A1rios/engenheiro-devops-sal%C3%A1rio-SRCH_KO0,17.htm"
+    },
+
+    {
+      "nome": "Git",
+      "descricao": "Git é um sistema de controle de versão distribuído.",
+      "ano": 2005,
+      "link": "https://git-scm.com/"
+    },
+    {
+      "nome": "GitHub",
+      "descricao": "GitHub é uma plataforma de hospedagem de código-fonte e arquivos com controle de versão usando o Git.",
+      "ano": 2008,
+      "link": "https://github.com/"
+    },
+    {
+      "nome": "Docker",
+      "descricao": "Docker é um conjunto de produtos de plataforma como serviço que usam virtualização de nível de sistema operacional para entregar software em pacotes chamados contêineres.",
+      "ano": 2013,
+      "link": "https://www.docker.com/"
+    },
+    {
+      "nome": "Visual Studio Code",
+      "descricao": "Visual Studio Code é um editor de código-fonte desenvolvido pela Microsoft para Windows, Linux e macOS.",
+      "ano": 2015,
+      "link": "https://code.visualstudio.com/"
+    },
+    {
+      "nome": "Figma",
+      "descricao": "Figma é um aplicativo da web colaborativo para design de interface.",
+      "ano": 2016,
+      "link": "https://www.figma.com/"
+    }
+  ]
+}
